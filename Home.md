@@ -1,6 +1,8 @@
 ### Bugs
 - The trail showing where your character will walk persists after character has started to move
 - Unit builder crashes the client. 
+- Options doesn't save 
+- Changing resolution doesn't work and crashes the game (Tested on Linux)
 
 ### Improvements
 - Unit builder needs default values for when there is no unit data
