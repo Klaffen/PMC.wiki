@@ -5,7 +5,7 @@
 - Changing resolution doesn't work and crashes the game (Tested on Linux)
 
 ### Improvements
-- Unit builder needs default values for when there is no unit data
+~~- Unit builder needs default values for when there is no unit data~~ **DONE**
 - Unit point validation before round starts to prevent cheating
 - Send squad data to host - host validates all squads, gives all units an ID and sends them back to the players
 
