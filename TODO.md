@@ -7,11 +7,11 @@
 - Unit point validation before round starts to prevent cheating
 
 ### Proposed changes (By Kent)
-- Weapon swapping needs to be rewritten.
+- Remove weapon swapping
 - Remove the turn based part
 - Add AI opponents
 
-## Weapon swapping
-- More clear what weapon is selected.
+## Weapons changes
+- Only 1 weapon per unit (+ grenade) - Limited amount of grenades? Powerup only? POWERUPS?
 - Weapons needs collision detection with terrain.
 - Grenade needs a visual effect.
